@@ -31,3 +31,8 @@ build/
 
 ### VS Code ###
 .vscode/
+# MQTT client persistence
+paho*/
+
+# macOS files
+.DS_Store
